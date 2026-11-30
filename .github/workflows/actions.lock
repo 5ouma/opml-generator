@@ -12,7 +12,7 @@ workflows:
     '.github/workflows/labeler.yml':
         - 'fuxingloh/multi-labeler@v5.0.0'
     '.github/workflows/merge-gatekeeper.yml':
-        - 'upsidr/merge-gatekeeper@v1.2.1'
+        - 'upsidr/merge-gatekeeper@v2.0.0'
     '.github/workflows/pre-commit.yml':
         - '5ouma/utils@v0.13.3'
     '.github/workflows/release.yml':
@@ -99,8 +99,8 @@ dependencies:
         commit: 'sha1-047aec4b6c0ce166f52958b5a97f5a3d927fd65b'
         owner_id: 177122
         repo_id: 524603982
-    'upsidr/merge-gatekeeper@v1.2.1':
-        ref: 'v1.2.1'
-        commit: 'sha1-09af7a82c1666d0e64d2bd8c01797a0bcfd3bb5d'
+    'upsidr/merge-gatekeeper@v2.0.0':
+        ref: 'v2.0.0'
+        commit: 'sha1-bcae4dd95601d7f4dec78eac18d17f372efbd7dd'
         owner_id: 46658952
         repo_id: 391836204
