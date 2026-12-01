@@ -67,7 +67,7 @@ jobs:
       id-token: write
     needs: tagpr
     if: ${{ needs.tagpr.outputs.tag != '' }}
-    runs-on: Ubuntu-Slim
+    runs-on: ubuntu-slim
     timeout-minutes: 1
 
     steps:

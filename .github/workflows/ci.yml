@@ -59,7 +59,7 @@ jobs:
     name: 📝 Format Check
     permissions:
       contents: read
-    runs-on: Ubuntu-Slim
+    runs-on: ubuntu-slim
     timeout-minutes: 2
 
     steps:
@@ -80,7 +80,7 @@ jobs:
     name: 🔍 Type Check
     permissions:
       contents: read
-    runs-on: Ubuntu-Slim
+    runs-on: ubuntu-slim
     timeout-minutes: 2
 
     steps:
@@ -107,7 +107,7 @@ jobs:
     name: 🧪 Test
     permissions:
       contents: read
-    runs-on: Ubuntu-Slim
+    runs-on: ubuntu-slim
     environment:
       name: CI
       deployment: false
@@ -149,7 +149,7 @@ jobs:
     name: 📦 Dry Run Publish
     permissions:
       contents: read
-    runs-on: Ubuntu-Slim
+    runs-on: ubuntu-slim
     timeout-minutes: 2
 
     steps:
